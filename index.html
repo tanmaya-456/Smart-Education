@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Education: Igniting Minds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <span class="site-title">Smart Education: Igniting Minds</span>
+        </div>
+    </header>
+
+    <main class="hero-section">
+        <div class="signup-container">
+            <div class="toggle-wrap">
+                <div class="toggle" role="tablist" aria-label="User type toggle">
+                    <button type="button" class="toggle-btn active" data-value="student" aria-pressed="true">Student</button>
+                    <button type="button" class="toggle-btn" data-value="faculty" aria-pressed="false">Faculty</button>
+                </div>
+            </div>
+
+            <div class="login-form">
+                <form id="authForm">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="email@example.com" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+                <a href="#" class="forgot-password">Forgot password?</a>
+            </div>
+        </div>
+    </main>
+
+    <section class="card-list-section">
+        <div class="card-list">
+            <div class="card">Smart time table scheduler</div>
+            <div class="card">Smart class Room</div>
+            <div class="card">Career counseling & consultancy</div>
+            <div class="card">E-Books</div>
+        </div>
+    </section>
+
+    <section class="feedback-section">
+        <h2 class="section-title">User Experience & Feedback</h2>
+        <div class="feedback-grid">
+            <div class="profile-card">Name: ***** <br>Experience: *****<br>Review: </div>
+            <div class="profile-card">Name: ***** <br>Experience: *****<br>Review: </div>
+            <div class="profile-card">Name: ***** <br>Experience: *****<br>Review: </div>
+            <div class="profile-card">Name: ***** <br>Experience: *****<br>Review: </div>
+        </div>
+        <div class="feedback-form-container">
+            <form id="feedbackForm">
+                <label for="username">Your Name</label>
+                <input type="text" id="username" name="username">
+                <label for="description">Your Feedback</label>
+                <textarea id="description" name="description" rows="4"></textarea>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <h2 class="section-title">FAQ’s</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div>Q. What is the purpose of this system?</div>
+                    <div class="arrow">&#9662;</div>
+                </div>
+                <div class="faq-answer">
+                    This system provides educational resources and tools for students and faculty.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div>Q. Is my data safe here?</div>
+                    <div class="arrow">&#9662;</div>
+                </div>
+                <div class="faq-answer">
+                    Yes, your data is securely stored and protected with encryption.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <div>Q. How do I update my profile?</div>
+                    <div class="arrow">&#9662;</div>
+                </div>
+                <div class="faq-answer">
+                    Go to the dashboard and click on the “Update” button under “Update Your Profile”.
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <img src="logo.png" alt="Logo" class="logofooter">
+                <p class="tagline">भारत के लिए वोट करें<br><strong>Vote for India</strong></p>
+            </div>
+            <div class="footer-column">
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Press</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-column social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
